@@ -21,7 +21,7 @@ abstract class Employee{
         
         Employee pe1=new PartTime("Vijay",1,5,10000);
         Employee pe2=new PartTime("Sandhya",2,6,20000);
-        
+        // Hii
         System.out.println("Full Time Emple Details");
         System.out.println("Employee Name  "+e.getName());
         System.out.println("Employee ID  "+e.getId());
